@@ -1,6 +1,6 @@
 # Christmas Fancy Dress Hurling Registration
 
-A responsive event page as apresentation layer above a google form.
+A responsive event page as a presentation layer above a google form.
 
 Submissions post to Google Forms in a hidden frame so the page can show its own
 confirmation without navigating away. The message appears when the response
